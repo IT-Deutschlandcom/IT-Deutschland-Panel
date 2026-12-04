@@ -1,0 +1,9 @@
+{
+  "name": "IT-Deutschland Panel (Node.js)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
+  "postStartCommand": "bash .devcontainer/start.sh",
+  "forwardPorts": [8000],
+  "portsAttributes": {
+    "8000": { "label": "Panel", "onAutoForward": "openBrowser", "visibility": "public" }
+  }
+}
