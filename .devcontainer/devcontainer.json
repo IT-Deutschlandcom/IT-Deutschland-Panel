@@ -1,10 +1,9 @@
 {
-  "name": "IT-Deutschland Panel (PHP + MariaDB)",
-  "image": "mcr.microsoft.com/devcontainers/php:8.2",
-  "postCreateCommand": "bash .devcontainer/setup.sh",
+  "name": "IT-Deutschland Panel (Node.js)",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:20",
   "postStartCommand": "bash .devcontainer/start.sh",
   "forwardPorts": [8000],
   "portsAttributes": {
-    "8000": { "label": "Panel", "onAutoForward": "openBrowser" }
+    "8000": { "label": "Panel", "onAutoForward": "openBrowser", "visibility": "public" }
   }
 }

@@ -1,0 +1,8 @@
+{
+  "name": "it-deutschland-panel",
+  "version": "2.0.0",
+  "private": true,
+  "description": "IT-Deutschland Panel – Node.js, Daten in JavaScript-Dateien, kein MySQL",
+  "scripts": { "start": "node server.js", "test": "node test/smoke.js" },
+  "engines": { "node": ">=18" }
+}
